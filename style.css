@@ -727,7 +727,8 @@ main {
 #p1,
 #p2,
 #p3,
-#p4 {
+#p4,
+#p5 {
     width: 28%;
     height: 400px;
 
@@ -834,7 +835,7 @@ main {
    
 }
 
-#p1:hover .project-menu ,#p2:hover .project-menu ,#p3:hover .project-menu , #p4:hover .project-menu{
+#p1:hover .project-menu ,#p2:hover .project-menu ,#p3:hover .project-menu , #p4:hover .project-menu,#p5:hover .project-menu {
     opacity: 1;
     visibility: visible;
 
@@ -864,7 +865,8 @@ main {
 #p1:hover .overlay,
 #p2:hover .overlay,
 #p3:hover .overlay,
-#p4:hover .overlay {
+#p4:hover .overlay,
+#p5:hover .overlay {
     opacity: 1;
     
 }
@@ -872,7 +874,8 @@ main {
 #p1:hover .img-box img,
 #p2:hover .img-box img,
 #p3:hover .img-box img,
-#p4:hover .img-box img {
+#p4:hover .img-box img,
+#p5:hover .img-box img {
     transform: scale(1.08);
 }
 
@@ -884,14 +887,16 @@ main {
 #p1,
 #p2,
 #p3,
-#p4 {
+#p4,
+#p5 {
     transition: all 0.35s ease;
 }
 
 #p1:hover,
 #p2:hover,
 #p3:hover,
-#p4:hover {
+#p4:hover,
+#p5:hover {
     transform: translateY(-8px);
    
     box-shadow:
@@ -904,7 +909,8 @@ main {
 #p1:hover h3,
 #p2:hover h3,
 #p3:hover h3,
-#p4:hover h3 {
+#p4:hover h3,
+#p5:hover h3 {
     color: #fffffff8;
     transition: color 0.3s ease;
 }
